@@ -7,7 +7,7 @@ function App() {
   const [loading, setLoading] = useState(false);
   const [darkMode, setDarkMode] = useState(false);
 
-  const apiKey = "67ec7f6b61ded691e16746df12d0e341";
+const apiKey = import.meta.env.VITE_API_KEY;
 
   const getWeather = async () => {
     if (!city) return;
